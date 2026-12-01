@@ -1,8 +1,8 @@
 # ExecuêÂ§êÂ£o Longa na prêÂ¡tica: agentes que trabalham horas sem perder o rumo
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -17,6 +17,6 @@ ConteêÂºdo aberto e gratuito do [ARCKHê AI](https://ARCKHê AI).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
