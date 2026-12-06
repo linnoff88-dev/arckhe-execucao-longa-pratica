@@ -8,4 +8,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): faça o seu agent
 - Área: https://linnoff88-dev.github.io/arckhe-execucao-longa-pratica/execucao-longa/
 - Kit: https://github.com/linnoff88-dev/execucao-longa
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-execucao-longa-pratica).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-execucao-longa-pratica/).
